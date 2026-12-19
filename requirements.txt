@@ -2,7 +2,7 @@ fastapi==0.142.2
 uvicorn[standard]==0.54.0
 torch==2.14.1
 mlflow==3.18.1
-scikit-learn==1.5.2
+scikit-learn==1.10.0
 matplotlib==3.9.3
 # Streamlit >=1.66 requires Python >=3.11.
 streamlit==1.65.0; python_version < "3.11"
